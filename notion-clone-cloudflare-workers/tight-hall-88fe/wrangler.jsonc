@@ -1,0 +1,35 @@
+/**
+ * For more details on how to configure Wrangler, refer to:
+ * https://developers.cloudflare.com/workers/wrangler/configuration/
+ */
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tight-hall-88fe",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-12-16",
+
+  "observability": {
+    "enabled": true
+  },
+
+  // 🔹 ENABLE WORKERS AI
+  "ai": {
+    "binding": "AI"
+  }
+
+  /**
+   * Smart Placement
+   * Docs: https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement
+   */
+  // "placement": { "mode": "smart" }
+
+  /**
+   * Environment Variables
+   */
+  // "vars": { "MY_VARIABLE": "production_value" }
+
+  /**
+   * Static Assets
+   */
+  // "assets": { "directory": "./public/", "binding": "ASSETS" }
+}
